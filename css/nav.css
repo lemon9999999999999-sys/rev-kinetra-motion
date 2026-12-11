@@ -22,4 +22,4 @@
 .menu a span{font-family:var(--mono);font-size:13px;font-weight:400;color:#777}
 .menu a:hover{color:var(--lime);padding-left:18px}
 @media (min-width:900px){.nav-links{display:flex}}
-@media (max-width:520px){.nav-cta{padding:0 18px;font-size:14px;height:48px}.nav-cta svg{display:none}.nav-logo b{font-size:19px}}
+@media (max-width:520px){.nav{height:64px;padding:0 10px;gap:8px}.nav-cta{padding:0 18px;font-size:14px;height:46px}.nav-cta svg{display:none}.nav-logo{gap:8px}.nav-logo b{font-size:19px}.nav-logo svg{width:40px;height:40px}.nav-burger{width:46px;height:46px}.hide-s{display:none}}

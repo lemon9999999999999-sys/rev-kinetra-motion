@@ -1,0 +1,27 @@
+.faq{padding:clamp(80px,12vw,170px) 0;background:var(--bg)}
+.faq-grid{display:grid;gap:40px}
+.faq-grid>div:first-child{display:grid;gap:18px;align-content:start}
+.acc{border-top:1.5px solid var(--ink)}
+.acc details{border-bottom:1.5px solid var(--line)}
+.acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;cursor:pointer;font-family:var(--display);font-weight:700;font-stretch:110%;font-size:clamp(20px,2.6vw,30px);letter-spacing:-.02em;line-height:1.15}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary i{position:relative;flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ink);transition:background .3s,transform .5s var(--ease)}
+.acc summary i::before,.acc summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:currentColor;transform:translate(-50%,-50%);transition:transform .4s var(--ease)}
+.acc summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc details[open] summary i{background:var(--lime);transform:rotate(180deg)}
+.acc details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.acc p{padding:0 60px 28px 0;color:var(--ink2);max-width:60ch;animation:fade .6s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(-8px)}}
+.foot{background:var(--dark);color:#fff;border-radius:var(--r) var(--r) 0 0;padding:clamp(70px,10vw,140px) 0 0;overflow:hidden}
+.foot-cta{display:grid;gap:26px;justify-items:start}
+.eyebrow.light{color:#a8a8b3}.eyebrow.light::before{background:var(--lime)}
+.foot-big{font-family:var(--display);font-weight:800;font-stretch:115%;font-size:clamp(44px,9.4vw,150px);line-height:.92;letter-spacing:-.045em;max-width:12ch}
+.foot-big span{color:var(--lime)}
+.foot-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn-line.light{border-color:#fff;color:#fff}.btn-line.light:hover{background:#fff;color:#000}
+.foot-row{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-top:90px;padding:28px 0;border-top:1px solid #26262c}
+.foot-row nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px;color:#c3c3cc}
+.foot-row nav a:hover{color:var(--lime)}
+.foot-row small{color:#7d7d89}
+.foot-word{font-family:var(--display);font-weight:900;font-stretch:150%;font-size:27vw;line-height:.72;letter-spacing:-.06em;color:#17171c;text-align:center;margin-top:20px;transform:translateY(12%);user-select:none}
+@media (min-width:960px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:80px}}

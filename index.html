@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kinetra — finished design, set in motion</title>
+<meta name="description" content="Kinetra turns finished design into polished motion. Hundreds of handcrafted presets, a browser editor and an AI agent bridge. No account required.">
+<meta name="theme-color" content="#f3f3f6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/stage.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/pricing.css">
+<link rel="stylesheet" href="css/closing.css">
+</head>
+<body class="is-loading">
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-logo"><svg viewBox="0 0 48 48" width="64" height="64"><use href="#logo"/></svg></div>
+  <div class="loader-count"><span id="loaderNum">0</span>%</div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#121214"/>
+      <path d="M10 33 L17 14 L19 33Z" fill="#f3f3f6"/>
+      <path d="M21 35 L24 12 L27 35Z" fill="#c8ff3e"/>
+      <path d="M29 33 L31 14 L38 33Z" fill="#f3f3f6" opacity=".85"/>
+    </symbol>
+    <filter id="warp" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="warpNoise" type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap id="warpMap" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
+<div id="cursor" aria-hidden="true"><span></span></div>
+<div id="progress"><i></i></div>
+
+<div data-include="partials/nav.html"></div>
+<main>
+  <div data-include="partials/hero.html"></div>
+  <div data-include="partials/presets.html"></div>
+  <div data-include="partials/editor.html"></div>
+  <div data-include="partials/distort.html"></div>
+  <div data-include="partials/agent.html"></div>
+  <div data-include="partials/devices.html"></div>
+  <div data-include="partials/pricing.html"></div>
+  <div data-include="partials/faq.html"></div>
+</main>
+<div data-include="partials/footer.html"></div>
+
+<script src="js/config.js"></script>
+<script src="js/include.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/reveal.js"></script>
+<script src="js/distort.js"></script>
+<script src="js/agent.js"></script>
+<script src="js/pricing.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
